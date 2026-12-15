@@ -57,8 +57,8 @@
 блок у цей NOTICE (джерело, автори, умови), потім коміть дані.
 Дані без запису тут = порушення provenance-контракту репозиторію.
 
-## Межа ВОЛЬНОСТІ
+## Межа дії ВОЛЬНОСТЕЙ
 
-Кореневий [LICENSE](LICENSE) стосується підтвердженої авторської роботи. Академічні тексти, корпуси, словники, датасети та матеріали зовнішніх джерел зберігають власні ліцензії, attribution та notices. Не став `LicenseRef-Volnist` на сторонні дані лише тому, що вони лежать у цьому репозиторії.
+Кореневий [LICENSE](LICENSE) стосується підтвердженої авторської роботи. Академічні тексти, корпуси, словники, датасети та матеріали зовнішніх джерел зберігають власні ліцензії, attribution та notices. Не став `LicenseRef-VOLNOSTI` на сторонні дані лише тому, що вони лежать у цьому репозиторії.
 
-Повна політика авторства та походження: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
+Повна політика авторства та походження: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
