@@ -2,15 +2,15 @@
 
 Класифікуй кожен матеріал як OWNER_ORIGINAL / THIRD_PARTY / MIXED / NOT_VERIFIED. Назва репозиторію, власник акаунта, fork/import або наявність файла не доводять авторства чи права на перелiцензування. Зовнішній контриб'ютор має явно надати ліцензійні умови й підтвердити право їх надати; AI/service-generated результат перевіряй за умовами сервісу та provenance вхідних матеріалів.
 
-Наша підтверджена оригінальна робота власника — під ВОЛЬНІСТЮ; чужі твори, upstream-код, форки, vendor, субмодулі, бібліотеки, дані, книги, моделі, ваги та медіа залишаються під власними ліцензіями й notices. Кореневий LICENSE не перелицензовує автоматично всі файли.
+Наша підтверджена оригінальна робота власника — під ВОЛЬНОСТЯМИ; чужі твори, upstream-код, форки, vendor, субмодулі, бібліотеки, дані, книги, моделі, ваги та медіа залишаються під власними ліцензіями й notices. Кореневий LICENSE не перелицензовує автоматично всі файли.
 
-**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
+**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
 
-Обов'язково читай [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md) та [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Обов'язково читай [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md) та [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 **Переваги ВОЛЬНОСТІ:** свобода користування, вивчення, зміни й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; орієнтир на більші можливості й меншу залежність; коротке людське формулювання. Це пояснення задуму, а не нові юридичні умови чи гарантії.
 
-**Не домислювати:** ВОЛЬНІСТЬ не можна називати MIT/GPL/Apache, copyleft, public domain, OSI-approved чи стандартним SPDX ID; `LicenseRef-VOLNOSTI` — локальний SPDX LicenseRef поза SPDX License List, не стандартний SPDX short ID і не сертифікація. Не вигадувати патентні права, гарантії, відповідальність, termination, sublicensing, source disclosure, share-alike або галузеві заборони. VEPL/HFL та інші нератифіковані чернетки не є чинною нормою.
+**Не домислювати:** ВОЛЬНОСТІ не можна називати MIT/GPL/Apache, copyleft, public domain, OSI-approved чи стандартним SPDX ID; `LicenseRef-VOLNOSTI` — локальний SPDX LicenseRef поза SPDX License List, не стандартний SPDX short ID і не сертифікація. Не вигадувати патентні права, гарантії, відповідальність, termination, sublicensing, source disclosure, share-alike або галузеві заборони. VEPL/HFL та інші нератифіковані чернетки не є чинною нормою.
 
 Не змінюй LICENSE/VOLNOSTI.md без прямого рішення власника. Перевіряй точний origin/commit, автора, права, notices і scope; невідоме = `BLOCKED / ASK-OWNER`. Чужі LICENSE/NOTICE не видаляти, Git history не переписувати.
 
