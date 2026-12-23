@@ -81,7 +81,7 @@ docs/          — методологія, claims-export, coordination
 
 Текст ВОЛЬНОСТЕЙ — коротке людяне формулювання свободи вивчати, змінювати й творити нове, не перетворюючи отриману свободу на владу над наступниками. Їхні переваги — зрозумілість, взаємність, рівність автора й отримувача та орієнтир на більше можливостей і меншу залежність. Усе сказано в самому LICENSE.
 
-Повна політика й правила для агентів: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+Повна політика й правила для агентів: [LICENSING-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
 
 
 ## Ліцензія та походження
@@ -94,4 +94,4 @@ docs/          — методологія, claims-export, coordination
 
 Авторські програми й пояснення відокремлюються від сторонніх академічних текстів, корпусів, словників і датасетів. Дотримуйся локального NOTICE та джерельних умов.
 
-Повні правила для агентів, переваг і provenance: [політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+Повні правила для агентів, переваг і provenance: [політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).

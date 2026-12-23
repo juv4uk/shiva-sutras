@@ -1,12 +1,12 @@
 # ПРАВА ТА ВОЛЬНОСТІ ТА ПОХОДЖЕННЯ — ОБОВ'ЯЗКОВО ДЛЯ АГЕНТІВ
 
-Класифікуй кожен матеріал як OWNER_ORIGINAL / THIRD_PARTY / MIXED / NOT_VERIFIED. Назва репозиторію, власник акаунта, fork/import або наявність файла не доводять авторства чи права на перелiцензування. Зовнішній контриб'ютор має явно надати ліцензійні умови й підтвердити право їх надати; AI/service-generated результат перевіряй за умовами сервісу та provenance вхідних матеріалів.
+Встановлюй конкретні факти про автора, джерело, точний scope і чинні умови матеріалу. Категорій авторства чи походження не запроваджуй: власник їх не дозволяв. Назва репозиторію, власник акаунта, fork/import або наявність файла не доводять авторства чи права на перелiцензування. Зовнішній контриб'ютор має явно надати ліцензійні умови й підтвердити право їх надати; AI/service-generated результат перевіряй за умовами сервісу та provenance вхідних матеріалів.
 
 Наша підтверджена оригінальна робота власника — під ВОЛЬНОСТЯМИ; чужі твори, upstream-код, форки, vendor, субмодулі, бібліотеки, дані, книги, моделі, ваги та медіа залишаються під власними ліцензіями й notices. Кореневий LICENSE не перелицензовує автоматично всі файли.
 
-**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+**Єдина міжрепозиторна політика та повні правила застосування:** [LICENSING-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
 
-Обов'язково читай [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md) та [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Обов'язково читай [LICENSING-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md) та [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 **Переваги ВОЛЬНОСТЕЙ:** свобода користування, вивчення, зміни й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; орієнтир на більші можливості й меншу залежність; коротке людське формулювання.
 
