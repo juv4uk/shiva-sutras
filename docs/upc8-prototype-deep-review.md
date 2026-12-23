@@ -1,6 +1,6 @@
 # Досконалий розбір прототипу UPC-8 у `shiva-sutras`
 
-**Автор:** Manus AI  
+**Автор проєкту:** AHAPXICT · **Огляд:** складено програмним інструментом  
 **Дата аналізу:** 18 серпня 2026 року  
 **Предмет:** `prototype/upc8.py`, `prototype/test_upc8.py`, `prototype/README.md`, `prototype/UPC8-documentation-ua.md`, а також пов’язані canon/epistemic артефакти.
 

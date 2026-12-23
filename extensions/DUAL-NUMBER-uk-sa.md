@@ -1,7 +1,7 @@
 # Двоїна ↔ Dvivacana: дуальне число в українській та санскриті
 
 **Статус:** research compilation · **Дата:** 2026-08-23
-**Автор:** Сакші (ox-alpha) · **Джерела:** litopys.org.ua, Wikipedia UA,
+**Автор проєкту:** AHAPXICT · **Агент:** Сакші (ox-alpha) · **Джерела:** litopys.org.ua, Wikipedia UA,
 uk.wikipedia/Двоїна, learnsanskrit.org, Whitney Sanskrit Grammar,
 BBC/Ponomariv, Коць 2011 (NBUV), Citko (PhilPapers)
 

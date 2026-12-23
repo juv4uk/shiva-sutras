@@ -1,7 +1,7 @@
 # UPC8 → Pratyāhāra Probe
 
 **Статус:** engineering prototype · **Дата:** 2026-08-23
-**Автор:** Оксі (Vyasa) · **Дистанції:** ORIENTATIONAL (див. §7)
+**Автор проєкту:** AHAPXICT · **Агент:** Оксі (Vyasa) · **Дистанції:** ORIENTATIONAL (див. §7)
 **Запуск:** через `my-lisp`: `my-lisp tests/upc8/pratyahara-probe.lisp`
 
 **Міграція 2026-09-18:** `probe.py` замінено нативним

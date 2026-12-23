@@ -1,6 +1,6 @@
 # Досконалий технічний огляд `shiva-sutras/prototype`
 
-**Автор огляду:** Manus AI  
+**Автор проєкту:** AHAPXICT · **Огляд:** складено програмним інструментом  
 **Дата:** 21 серпня 2026  
 **Репозиторій і зріз:** `juv4uk/shiva-sutras`, commit `12b57bd4151336cb020c01fd4e3ee0e44809b9c2`  
 **Обсяг:** каталог `prototype/`, його Python/Node tests, RTL testbenches, міжшарові інваріанти та документовані engineering claims.  

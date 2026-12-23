@@ -1,7 +1,7 @@
 # Dual-Witness Cognate Detector
 
 **Статус:** experimental prototype · v1 REJECTED by evaluation, v2 designed
-**Автор:** Сакші (sākṣī, ox-alpha) · **Дата:** 2026-08-22
+**Автор проєкту:** AHAPXICT · **Агент:** Сакші (sākṣī, ox-alpha) · **Дата:** 2026-08-22
 **Залежності:** `../upc8.py`, `extensions/cognates-uk-sa.embeddings.jsonl`
 
 ---

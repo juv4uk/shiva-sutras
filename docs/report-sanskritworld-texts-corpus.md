@@ -1,6 +1,6 @@
 # Зведений аудит та інвентаризаційний звіт корпусу `sanskritworld_texts`
 
-**Автор:** Ecosystem Lead & Sanskrit Corpus Specialist  
+**Автор проєкту:** AHAPXICT · **Агент:** Ecosystem Lead & Sanskrit Corpus Specialist  
 **Дата аудиту:** 2026-08-21  
 **Локація корпусу:** [`/home/agents/GitHub/shiva-sutras/ksetra/sanskritworld_texts`](file:///home/agents/GitHub/shiva-sutras/ksetra/sanskritworld_texts)  
 **Статус верифікації:** `[empirically confirmed]`  

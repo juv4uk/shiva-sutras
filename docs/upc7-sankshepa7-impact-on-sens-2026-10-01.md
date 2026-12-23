@@ -1,6 +1,6 @@
 # Що станеться в SENS, якщо UPC-7 перейде з ручної таблиці на saṅkṣepa7 (одна сторінка для власника)
 
-Автор: агент «шіва», 2026-10-01. **Лише читання SENS; нічого не змінено.** Запускав: `grep`/читання `contracts/text7-upc7.lock`, `scripts/generate-text7-projection.py`, `.github/workflows/text7-projection.yml`, `crates/sens/src/text7_projection_generated.rs` (SENS `6960ae1c`); у shiva-sutras `prototype/upc7-table.sha256`, `upc7_cold_witness.lisp`; незалежний перерахунок 43/46 (PR #65). **Не запускав:** тести SENS, `cargo`, генератор, C11-свідка. **Не перевірив:** інших споживачів байтів UPC-7 поза файлами `text7*` у SENS.
+Автор проєкту: AHAPXICT. Агент: «шіва», 2026-10-01. **Лише читання SENS; нічого не змінено.** Запускав: `grep`/читання `contracts/text7-upc7.lock`, `scripts/generate-text7-projection.py`, `.github/workflows/text7-projection.yml`, `crates/sens/src/text7_projection_generated.rs` (SENS `6960ae1c`); у shiva-sutras `prototype/upc7-table.sha256`, `upc7_cold_witness.lisp`; незалежний перерахунок 43/46 (PR #65). **Не запускав:** тести SENS, `cargo`, генератор, C11-свідка. **Не перевірив:** інших споживачів байтів UPC-7 поза файлами `text7*` у SENS.
 
 ## 1. Як це закріплено сьогодні
 

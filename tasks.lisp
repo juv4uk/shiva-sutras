@@ -120,7 +120,7 @@
   ))
   ("SHIVA-UPC8-ARCHITECTURE-DECISION" . (
     (priority . 4.5)
-    (description . "DECISION NEEDED (human, not agent): whether to accept the layered UPC representation architecture proposed across docs/upc-unified-architecture.md, docs/upc8-for-my-lisp.md, docs/upc8-cml-integration.md, docs/upc8-fpga-economics-and-optimization.md (all authored by Manus AI, an external tool, currently uncommitted-in-spirit -- i.e. present but not ratified as contracts). These are cross-repo proposals touching my-lisp/cml/fpga-lisp, not something shiva-sutras can unilaterally decide. fpga-lisp-1 is already waiting on an explicit go-ahead before any UPC-8 RTL work (see .local-notes and fpga-lisp's own UPC-8 assessment note) -- this task is that decision point.")
+    (description . "DECISION NEEDED (human, not agent): whether to accept the layered UPC representation architecture proposed across docs/upc-unified-architecture.md, docs/upc8-for-my-lisp.md, docs/upc8-cml-integration.md, docs/upc8-fpga-economics-and-optimization.md (all drafted with an external tool, currently uncommitted-in-spirit -- i.e. present but not ratified as contracts). These are cross-repo proposals touching my-lisp/cml/fpga-lisp, not something shiva-sutras can unilaterally decide. fpga-lisp-1 is already waiting on an explicit go-ahead before any UPC-8 RTL work (see .local-notes and fpga-lisp's own UPC-8 assessment note) -- this task is that decision point.")
     (done . ())
   ))
 

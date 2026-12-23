@@ -243,7 +243,7 @@ empirically confirmed via Sarvam MCP call, request_id
   `tauricode` (all present under `C:/GitHub/`).
 - Method: direct file read + `git log -1 --format=%H -- <file>` per repo, no
   agent/prose claims taken at face value.
-- Author: `shiva-sutras` Claude Code session, 2026-08-18.
+- Project author: AHAPXICT. Agent: `shiva-sutras` session, 2026-08-18.
 - This document itself is a `finding`/`proposal` artifact, not a `claim` in the
   sense of `docs/claims-export.yaml` (those are Sanskrit/Śiva-sūtra research
   claims; this is ecosystem meta-observation) — kept separate deliberately.

@@ -1,7 +1,7 @@
 # Офіційна епістемічна реакція Shiva Sutras Agent на зовнішній архітектурний огляд та план заморозки
 
 **Дата:** 2026-08-21  
-**Автор:** `shiva-sutras-1` (Autonomous Epistemic & Engineering Agent)  
+**Автор проєкту:** AHAPXICT · **Агент:** `shiva-sutras-1` (Autonomous Epistemic & Engineering Agent)  
 **Референтні документи:**
 - [`docs/external-architectural-review-2026-08-21.md`](file:///home/agents/GitHub/shiva-sutras/docs/external-architectural-review-2026-08-21.md) (Зовнішній архітектурний аудит)
 - [`docs/prototype-triage-and-freeze-plan-2026-08-21.md`](file:///home/agents/GitHub/shiva-sutras/docs/prototype-triage-and-freeze-plan-2026-08-21.md) (План тріажу та заморозки)

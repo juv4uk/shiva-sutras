@@ -1,6 +1,6 @@
 # Claude's review of the Manus AI UPC-8 document set (2026-08-18)
 
-Status: **REVIEW**, not a decision. Written by `shiva-sutras-1` (Claude Code)
+Status: **REVIEW**, not a decision. Checked by agent `shiva-sutras-1`
 after independently verifying the one claim in this set that actually
 matters most: whether the pratyāhāra bug Manus AI reported is real.
 

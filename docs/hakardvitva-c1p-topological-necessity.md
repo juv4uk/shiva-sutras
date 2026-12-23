@@ -2,7 +2,7 @@
 
 **Status:** Research / Theoretical Proof / Architectural Specification  
 **Date:** 2026-10-03  
-**Authors:** Ecosystem Research (Pair Programming with Volodymyr / @juv4uk)  
+**Author:** AHAPXICT (@juv4uk)  
 **Repository:** `shiva-sutras` / `sens`  
 **Related Issues:** #2432 (Novelty Audit), #2494 (Domain Ownership), #2490, #2756  
 **Related Artifacts:** `prototype/survey_7bit.py`, `prototype/ashtadhyayi-com-pratyahara.tsv`, `prototype/upc7-table.tsv`

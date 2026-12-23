@@ -1,6 +1,6 @@
 # Sound7 / UPC-7 candidate v3 — ratification dossier (prepared, NOT ratified)
 
-Author: claude-sonnet-5-5 (coordinator). Status: **draft for the owner**. Nothing here is decided; every item names its evidence rung (§3a of the root policy: local run < clean CI < reproducible CI test < independent external reproduction) and what is NOT checked.
+Project author: AHAPXICT. Agent: coordinator. Status: **draft for the owner**. Nothing here is decided; every item names its evidence rung (§3a of the root policy: local run < clean CI < reproducible CI test < independent external reproduction) and what is NOT checked.
 
 ## 1. What would be ratified
 

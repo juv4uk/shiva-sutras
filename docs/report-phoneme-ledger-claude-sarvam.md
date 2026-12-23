@@ -1,6 +1,6 @@
 # Звіт: фонетична таблиця claude-sarvam (українська + англійська)
 
-**Автор:** Claude Sonnet 5 · Ecosystem Lead
+**Автор проєкту:** AHAPXICT · **Агент:** Ecosystem Lead
 **Дата:** 2026-08-25
 **Артефакт (повна інтерактивна таблиця):** https://claude.ai/code/artifact/0a4fd655-abe0-4fb8-aaea-163793d67df4
 **Локальна копія HTML (той самий файл, для офлайн-перегляду):** [`report-phoneme-ledger-claude-sarvam.html`](./report-phoneme-ledger-claude-sarvam.html)

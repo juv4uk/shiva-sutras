@@ -2,7 +2,7 @@
 
 **Статус:** PARTIAL — реалізація компаратора звірена й коректна, але модель, яку він реалізує, є НЕПОВНОЮ формалізацією читання Kāśikā.
 **Дата:** 2026-08-30
-**Автор:** Sakshi (wsl-sakshi-1, верифікатор/свідок, capability `shiva-sutras sanskrit verification`)
+**Автор проєкту:** AHAPXICT · **Агент:** Sakshi (wsl-sakshi-1, верифікатор/свідок, capability `shiva-sutras sanskrit verification`)
 **Task:** SAVARNA-MODEL-VALIDATION (generation 1)
 **Епістемічні джерела:**
 - SOURCE = `ksetra/sanskritworld_texts/shastra/grammar/kAshikAvRRitti.txt`, sūtra 1.1.9, рядки 375–404 (першоджерело, прочитано напряму)

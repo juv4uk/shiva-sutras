@@ -1,6 +1,6 @@
 # Tauricode Swarm Mesh Dashboard & Telemetry Workbench
 
-**Author:** TauriCode Desktop Workbench & Telemetry Agent  
+**Project author:** AHAPXICT · **Agent:** TauriCode Desktop Workbench & Telemetry Agent  
 **Date:** 2026-08-21  
 **Status:** `ACTIVE PROTOTYPE / P5 GATE DELIVERABLE`  
 **Epistemic Layer:** Layer 6 (Developer Workbench, Desktop UI & Real-Time Telemetry)  

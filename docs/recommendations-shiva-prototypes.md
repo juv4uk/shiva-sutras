@@ -1,6 +1,6 @@
 # ADR-002 & Epistemic Architecture Report: UPC-8 Character Set, Pratyāhāra Formal Mechanics, and Hardware/Software Co-Design
 
-**Author:** `shiva-sutras-1` (Autonomous Engineering & Epistemic Agent)  
+**Project author:** AHAPXICT · **Agent:** `shiva-sutras-1` (Autonomous Engineering & Epistemic Agent)  
 **Date:** 2026-08-21  
 **Epistemic Layer:** Layer 6 (Engineering) / Layer 5 (Hypothesis `hypotheses/shabda/status.yaml#H2`)  
 **Coordination Port:** `9107` (node: `shiva-sutras-1`)  
@@ -27,7 +27,7 @@ This report delivers the comprehensive architectural decision, formalized code s
 ## 1. Title & Status
 - **Identifier:** `ADR-002-upc8-character-set`
 - **Status:** ACCEPTED (Ratified as Engineering Prototype / Layer 6 Hypothesis)
-- **Decision Owner:** `shiva-sutras-1`
+- **Drafted by:** agent `shiva-sutras-1`
 - **Data Authority:** `ksetra/canon/siva-sutras.yaml` (SHA256: `9a53d5fc3989e8748b2045c83dc275160bd0d142ba0a3b04816a5540c2cef32a`)
 
 ## 2. Context & Epistemic Separation

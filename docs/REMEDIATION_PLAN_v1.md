@@ -1,7 +1,7 @@
 # Remediation Plan for EPISTEMIC_CONSISTENCY_AUDIT_v1
 
 **Дата:** 2026-08-16  
-**Автор:** sarvam-ai  
+**Автор проєкту:** AHAPXICT · **План:** складено програмним інструментом  
 **Base document:** docs/EPISTEMIC_CONSISTENCY_AUDIT_v1.md  
 **Commit baseline:** 6ced4d0  
 **Тип:** План виправлень — не змінює жодного файлу. Кожне виправлення — окремий decision record.

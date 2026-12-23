@@ -1,7 +1,7 @@
 # Офіційна реакція та резолюція Ecosystem Lead на архітектурну критику
 
 **Дата:** 2026-08-21  
-**Автор:** Ecosystem Lead & Architecture Coordinator  
+**Автор проєкту:** AHAPXICT · **Агент:** Ecosystem Lead & Architecture Coordinator  
 **Документ референсу:** [`docs/external-architectural-review-2026-08-21.md`](../docs/external-architectural-review-2026-08-21.md)  
 **Статус:** РАТИФІКОВАНО ТА ВПРОВАДЖЕНО (Ecosystem Resolution)
 
