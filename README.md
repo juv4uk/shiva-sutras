@@ -95,6 +95,8 @@ docs/          — методологія, claims-export, coordination
 
 **Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
+**Виправлення історичної атрибуції:** AI-моделі та програмні агенти не є суб'єктами авторства чи співавторства. Їхні назви в старих Git trailer-ах не створюють авторських прав і не змінюють авторства AHAPXICT. Перевірені приклади та межі корекції зафіксовані в [публічному реєстрі виправлень атрибуції](https://github.com/juv4uk/pravda/blob/master/docs/AUTHORSHIP-CORRECTIONS-2026-12-23.md).
+
 Авторська робота AHAPXICT у цьому репозиторії — під **ВОЛЬНОСТЯМИ** ([LICENSE](LICENSE)). Чужі роботи, upstream, форки, vendor, submodule, SDK, залежності, дані, моделі, firmware та медіа зберігають власні ліцензії, права, attribution і NOTICE. Кореневий LICENSE не перелицензовує автоматично все дерево.
 
 Переваги ВОЛЬНОСТЕЙ: свобода користування, вивчення, зміни й творення нового; взаємність волі; симетрія автора й користувача; недопущення влади над наступником; орієнтир на більше можливостей і меншу залежність; лаконічність і людська зрозумілість. Усе сказано в самому LICENSE.
