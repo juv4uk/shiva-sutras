@@ -28,20 +28,20 @@ jobs:
         with:
           path: shiva-sutras
 
-      - name: Checkout my-lisp runtime
+      - name: Checkout SENS runtime
         uses: actions/checkout@v4
         with:
-          repository: juv4uk/my-lisp
-          path: my-lisp
+          repository: juv4uk/sens
+          path: sens
 
-      - name: Build my-lisp CLI
-        working-directory: my-lisp
-        run: cargo build -p my-lisp-cli --bin my-lisp
+      - name: Build SENS CLI
+        working-directory: sens
+        run: cargo build --locked -p sens-cli --bin sens
 
       - name: Test canon YAML reader
         working-directory: shiva-sutras
-        run: ../my-lisp/target/debug/my-lisp tests/canon/siva-sutras-reader.lisp
+        run: ../sens/target/debug/sens tests/canon/siva-sutras-reader.lisp
 
       - name: Test 42-ID versus 43-position index models
         working-directory: shiva-sutras
-        run: ../my-lisp/target/debug/my-lisp tests/canon/siva-sutras-index.lisp
+        run: ../sens/target/debug/sens tests/canon/siva-sutras-index.lisp
