@@ -34,6 +34,22 @@ jobs:
           repository: juv4uk/sens
           path: sens
 
+      - name: Install pinned Zig 0.16.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=0.16.0
+          sha=70e49664a74374b48b51e6f3fdfbf437f6395d42509050588bd49abe52ba3d00
+          archive="$RUNNER_TEMP/zig-x86_64-linux-${version}.tar.xz"
+          curl --fail --location --retry 3 --silent --show-error \
+            "https://ziglang.org/download/${version}/zig-x86_64-linux-${version}.tar.xz" \
+            --output "$archive"
+          actual="$(sha256sum "$archive" | awk '{print $1}')"
+          test "$actual" = "$sha"
+          tar -xJf "$archive" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/zig-x86_64-linux-${version}" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/zig-x86_64-linux-${version}/zig" version
+
       - name: Build SENS CLI
         working-directory: sens
         run: cargo build --locked -p sens-cli --bin sens
