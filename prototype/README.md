@@ -153,16 +153,13 @@ This prototype implements the encoding/hardware layer of the five-layer architec
 
 ## UPC-14 v3 (2026-10-13) — full English phoneme experiment
 
-Separate from the historical experimental UPC-8 described above, the new
-[UPC-14 v3 English sound geometry](UPC14-v3.md) provides the **44 English
-reference-accent phonemes**, not written English letters: 7 reuse unchanged
-UPC-14 v2 sound identities; 37 receive new 14-bit *typed* feature
-coordinates with prefix 11. The old 42 Śiva-sūtra sound vertices,
-it-markers and UPC-7/SENS D7 coordinates are unmodified.
+Separate from the historical experimental UPC-8 described above,
+[UPC-14 v3](UPC14-v3.md) lists the **44 English reference-accent phonemes**,
+not written English letters. Only those the historical UPC-14 v2 graph can
+express are encoded: 7 shared sounds and 3 derived by existing edges; the
+other 34 are explicitly unrepresented, each with the missing law named.
 
-Files: upc14v3.py (geometry/decoder/typed voice and vowel edges),
-test_upc14v3.py (44-source witnesses, exhaustive inverse and
-reversibility checks), .github/workflows/upc14-v3.yml.
+Files: upc14v3.py, test_upc14v3.py, .github/workflows/upc14-v3.yml.
 This v3 is a **research candidate**, not a universal human-sounds
 standard, and does not encode English spelling.
 
@@ -170,12 +167,11 @@ standard, and does not encode English spelling.
 ## Окремі сучасні версії звукової геометрії
 
 **UPC-14 v3**: upc14v3.py + UPC14-v3.md
-(44 англійські фонеми, 7 історичних + 37 типізованих розширень).
+(44 англійські фонеми: 10 з кодом на графі v2, 34 непредставлені).
 
 **UPC-7 v4**: upc7v4.py + UPC7-v4.md + test_upc7v4.py
-(сумісний за семантикою звуків 7-бітний потік,
-44/44 англійських фонем, 7 одноклітинкових та
-37 двоклітинкових W7 звуків, явний версійний кадр).
+(будувався на попередній редакції UPC-14 v3; з чинною не сумісний,
+долю не вирішено).
 
 Ці окремі experimental candidates НЕ міняють історичні
 UPC-8, UPC-14 v2, UPC-7 v2 / v3 або SENS D7.
