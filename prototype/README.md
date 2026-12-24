@@ -170,8 +170,8 @@ standard, and does not encode English spelling.
 (44 англійські фонеми: 10 з кодом на графі v2, 34 непредставлені).
 
 **UPC-7 v4**: upc7v4.py + UPC7-v4.md + test_upc7v4.py
-(будувався на попередній редакції UPC-14 v3; з чинною не сумісний,
-долю не вирішено).
+(стоїть на замороженій 44-фонемній редакції upc14v3_44.py, а не на чинному
+upc14v3.py).
 
 Ці окремі experimental candidates НЕ міняють історичні
 UPC-8, UPC-14 v2, UPC-7 v2 / v3 або SENS D7.

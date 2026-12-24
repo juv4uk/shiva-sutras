@@ -1,4 +1,4 @@
-name: UPC-7 v4 — exact 7-bit stream from UPC-14 v3
+name: UPC-7 v4 — exact 7-bit stream from the frozen 44-phoneme UPC-14 v3
 
 on:
   push:
@@ -7,8 +7,8 @@ on:
       - "prototype/upc7v4.py"
       - "prototype/test_upc7v4.py"
       - "prototype/UPC7-v4.md"
-      - "prototype/upc14v3.py"
-      - "prototype/test_upc14v3.py"
+      - "prototype/upc14v3_44.py"
+      - "prototype/test_upc14v3_44.py"
       - "prototype/upc14v2.py"
       - "prototype/upc7_derive.py"
       - "prototype/upc7-table-v3.tsv"
@@ -19,8 +19,8 @@ on:
       - "prototype/upc7v4.py"
       - "prototype/test_upc7v4.py"
       - "prototype/UPC7-v4.md"
-      - "prototype/upc14v3.py"
-      - "prototype/test_upc14v3.py"
+      - "prototype/upc14v3_44.py"
+      - "prototype/test_upc14v3_44.py"
       - "prototype/upc14v2.py"
       - "prototype/upc7_derive.py"
       - "prototype/upc7-table-v3.tsv"
@@ -45,7 +45,7 @@ jobs:
         run: python3 -m unittest -v test_upc7v4
       - name: UPC-14 v3 donor English 44-phoneme witness
         working-directory: prototype
-        run: python3 -m unittest -v test_upc14v3
+        run: python3 -m unittest -v test_upc14v3_44
       - name: Historical UPC-14 v2 sound graph regression
         working-directory: prototype
         run: python3 -m unittest -v test_upc14v2

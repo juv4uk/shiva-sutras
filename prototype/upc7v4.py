@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Iterable
 from dataclasses import dataclass
 import upc14v2 as v2
-import upc14v3 as v3
+import upc14v3_44 as v3  # заморожена редакція, не чинний upc14v3
 from upc7_derive import derive
 
 VERSION = "UPC-7 v4"
@@ -46,7 +46,7 @@ def git_blob_sha(path: Path) -> str:
 def authority_check() -> None:
     """Fail closed if either snapshot changes without an explicit v4 revision."""
     for p, want in ((ROOT / "upc7-table-v3.tsv", V3_TABLE_SHA1),
-                    (ROOT / "upc14v3.py", UPC14V3_SHA1)):
+                    (ROOT / "upc14v3_44.py", UPC14V3_SHA1)):
         observed = git_blob_sha(p)
         if observed != want:
             raise UPC7V4Error(f"authority drift: {p.name}: {observed}, expected {want}")
