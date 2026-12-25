@@ -776,7 +776,7 @@ export const PHONEME_DATA_REGISTRY: Record<string, PhonemeVectorData> = {
       binary: '0100000001001000',
       isVowel: false,
       sthana: { kanthya: false, talavya: false, murdhanya: false, dantya: true, osthya: false, name: 'Dantya + Palatalized' },
-      prayatna: { sprsta: true, mahaprana: false, ghosa: false, anunasika: false, name: 'Spṛṣṭa, Aghoṣa, M'yakiy' },
+      prayatna: { sprsta: true, mahaprana: false, ghosa: false, anunasika: false, name: 'Spṛṣṭa, Aghoṣa, M\'yakiy' },
       svara: { length: 'hrasva', accent: 'udatta' },
       modifier: { isPalatalized: true, isExtension: true }
     },
