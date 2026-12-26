@@ -107,7 +107,7 @@ run_golden_tests()
 # 2. Manifest Loading
 processed = {}
 if os.path.exists(MANIFEST_FILE):
-    with open(MANIFEST_FILE, "r") as f:
+    with open(MANIFEST_FILE, "r", encoding="utf-8") as f:
         for line in f:
             if not line.strip(): continue
             record = json.loads(line)
@@ -158,7 +158,7 @@ for i, f in enumerate(files):
                 enc_used = 'utf-16le'
             except:
                 counts["BROKEN"] += 1
-                with open(MANIFEST_FILE, "a") as mf:
+                with open(MANIFEST_FILE, "a", encoding="utf-8") as mf:
                     mf.write(json.dumps({"source": rel_path, "source_sha256": source_sha256, "status": "BROKEN", "converter_version": VERSION}) + "\n")
                 continue
 
@@ -216,7 +216,7 @@ tags:
         "converter_version": VERSION,
         "derived_sha256": derived_sha256
     }
-    with open(MANIFEST_FILE, "a") as mf:
+    with open(MANIFEST_FILE, "a", encoding="utf-8") as mf:
         mf.write(json.dumps(rec) + "\n")
         
     if status == "CONFIRMED":

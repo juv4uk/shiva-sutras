@@ -13,7 +13,7 @@ class EdgeBenchParityTests(unittest.TestCase):
     def test_parity_before_any_timing(self):
         with tempfile.TemporaryDirectory() as t:
             header = subprocess.run([sys.executable, os.path.join(HERE, "gen_edges.py")], check=True, capture_output=True, text=True).stdout
-            open(os.path.join(t, "edges.h"), "w").write(header)
+            open(os.path.join(t, "edges.h"), "w", encoding="utf-8").write(header)
             binary = os.path.join(t, "be")
             subprocess.run(["gcc", "-O2", "-I", t, "-o", binary, os.path.join(HERE, "bench_edges.c")], check=True)
             got = {}

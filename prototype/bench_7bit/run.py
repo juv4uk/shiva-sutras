@@ -24,7 +24,7 @@ def refs(binary, d, q, n, mode):
     with tempfile.NamedTemporaryFile("r", suffix=".vg") as log:
         subprocess.run(["valgrind", "--tool=cachegrind", "--cache-sim=no", "--cachegrind-out-file=/dev/null",
                         f"--log-file={log.name}", str(binary), d, q, str(n), mode], check=True, capture_output=True)
-        return int(re.search(r"I\s+refs:\s+([\d,]+)", Path(log.name).read_text()).group(1).replace(",", ""))
+        return int(re.search(r"I\s+refs:\s+([\d,]+)", Path(log.name).read_text(encoding="utf-8")).group(1).replace(",", ""))
 
 
 def main():
@@ -35,7 +35,7 @@ def main():
     a = ap.parse_args()
     with tempfile.TemporaryDirectory() as t:
         binary = Path(t) / "bench7"
-        (HERE / "tables.h").write_text(sh([sys.executable, str(HERE / "gen_tables.py")]))
+        (HERE / "tables.h").write_text(sh([sys.executable, str(HERE / "gen_tables.py")]), encoding="utf-8")
         sh(["gcc", "-O2", "-Wall", "-Wextra", "-o", str(binary), str(HERE / "bench7.c")])
         out = [f"# gcc: {sh(['gcc', '--version']).splitlines()[0]}", f"# valgrind: {sh(['valgrind', '--version']).strip()}"]
         for d in DESIGNS:

@@ -111,7 +111,7 @@ def main():
     v51_path = os.path.join(base_dir, '../../ksetra/astadhyayi/blind/candidate-phonological-rules.yaml')
     if os.path.exists(v51_path):
         import yaml
-        with open(v51_path, 'r') as f:
+        with open(v51_path, 'r', encoding='utf-8') as f:
             sutras = yaml.safe_load(f)
         all_ids = sorted(set(s['sutra_id'] for s in sutras))
     

@@ -35,7 +35,7 @@ class DigitCandidateTests(unittest.TestCase):
         import hashlib
         import os
         raw = open(os.path.join(D.HERE, "upc7-table.tsv"), "rb").read()
-        want = open(os.path.join(D.HERE, "upc7-table.sha256")).read().split()[0]
+        want = open(os.path.join(D.HERE, "upc7-table.sha256"), encoding="utf-8").read().split()[0]
         self.assertEqual(hashlib.sha256(raw).hexdigest(), want)
 
 
