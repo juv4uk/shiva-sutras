@@ -1,5 +1,7 @@
+import os
 import subprocess
 import sys
+import tempfile
 import unittest
 
 import d7_falsifiers as F
@@ -15,7 +17,16 @@ class FalsifierTests(unittest.TestCase):
     def test_the_commands_in_the_map_exit_zero(self):
         for row in M.rows()[:1] + M.rows()[3:4]:
             cmd = row[M.COLUMNS.index("falsifier_cmd")].split(" (and ")[0]
-            self.assertEqual(subprocess.run(cmd.replace('cd prototype && ', ''), shell=True, capture_output=True).returncode, 0, cmd)
+            # The map spells the command with a bare `python3`, which Windows
+            # does not have on PATH. Run the same code with this interpreter,
+            # without a shell, so quoting and PATH behave the same everywhere.
+            prefix = 'python3 -c "'
+            self.assertIn(prefix, cmd)
+            code = cmd.split(prefix, 1)[1]
+            self.assertTrue(code.endswith('"'))
+            self.assertEqual(
+                subprocess.run([sys.executable, "-c", code[:-1]], capture_output=True).returncode,
+                0, cmd)
 
     def test_a_falsifier_fails_when_the_claim_is_false(self):
         original = F.L.SIGN_CELL.copy()
@@ -44,6 +55,22 @@ class PositionAttackTests(unittest.TestCase):
 
     def test_control_permuting_the_bit_positions_of_the_14_bit_code(self):
         self.assertEqual(F.attack_bit_positions(trials=50), {"asp": 50, "voice": 50, "of": 50})
+
+
+class WindowsNoPython3Tests(unittest.TestCase):
+    """Windows has no `python3` command on PATH (it has `python` and `py`).
+    The map spells its falsifier commands with `python3`, so run the real
+    test with a PATH that contains no `python3` at all -- exactly what
+    Windows looks like."""
+
+    def test_falsifier_command_runs_without_python3_on_path(self):
+        test_name = "FalsifierTests.test_the_commands_in_the_map_exit_zero"
+        with tempfile.TemporaryDirectory() as empty_path:
+            env = dict(os.environ, PATH=empty_path)
+            proc = subprocess.run(
+                [sys.executable, os.path.abspath(__file__), test_name],
+                env=env, capture_output=True, encoding="utf-8", errors="replace")
+        self.assertEqual(proc.returncode, 0, proc.stderr[-2000:])
 
 
 if __name__ == "__main__":
