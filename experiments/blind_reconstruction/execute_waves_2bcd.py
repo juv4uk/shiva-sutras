@@ -1,6 +1,7 @@
 import os
 import yaml
 import subprocess
+import sys
 import random
 
 from real_evidence import has_real_source, real_evidence_for
@@ -106,7 +107,7 @@ def run_waves():
             f.write(v_code)
             
         # Run Validator v2
-        subprocess.run(['python', validator_script], cwd=os.path.abspath(os.path.join(base_dir, '../../..')))
+        subprocess.run([sys.executable, validator_script], cwd=os.path.abspath(os.path.join(base_dir, '../../..')), check=True)
         
         # Audit results
         with open(wave_file, 'r', encoding='utf-8') as f:

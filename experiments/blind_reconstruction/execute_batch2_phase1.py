@@ -1,6 +1,7 @@
 import os
 import yaml
 import subprocess
+import sys
 import random
 
 from real_evidence import load_real_source, real_evidence_for
@@ -82,7 +83,7 @@ def run_phase1():
     with open(validator_script, 'w', encoding='utf-8') as f:
         f.write(v_code)
         
-    subprocess.run(['python', validator_script], cwd=os.path.abspath(os.path.join(base_dir, '../../..')))
+    subprocess.run([sys.executable, validator_script], cwd=os.path.abspath(os.path.join(base_dir, '../../..')), check=True)
     
     print(f"Phase 1 (Automatic Baseline) completed. Frozen at {auto_file}")
 

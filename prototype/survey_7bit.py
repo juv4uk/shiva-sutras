@@ -163,5 +163,15 @@ def measure() -> Dict[str, dict]:
     return report
 
 
+def utf8_console() -> None:
+    """Консоль Windows кодує вивід у cp1251, і деванаґарі в ньому валить друк."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError, OSError):
+            pass
+
+
 if __name__ == "__main__":
+    utf8_console()
     print(json.dumps(measure(), ensure_ascii=False, indent=2))

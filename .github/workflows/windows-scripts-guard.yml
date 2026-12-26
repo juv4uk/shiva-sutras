@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: LicenseRef-VOLNOSTI
+name: Сценарії на Windows — стала назва python і друк у cp1251
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-scripts-guard:
+    name: Проба сценаріїв на Windows
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Стала назва python і друк деванаґарі в cp1251
+        run: python3 -m unittest -v tests/test_windows_scripts.py
