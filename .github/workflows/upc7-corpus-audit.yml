@@ -9,6 +9,15 @@ on:
       - "prototype/upc7_layouts.py"
       - "prototype/upc7_geometry.py"
       - ".github/workflows/upc7-corpus-audit.yml"
+  push:
+    branches: [master]
+    paths:
+      - "prototype/upc7_corpus_audit.py"
+      - "prototype/upc7-corpus-report.json"
+      - "prototype/corpus/**"
+      - "prototype/upc7_layouts.py"
+      - "prototype/upc7_geometry.py"
+      - ".github/workflows/upc7-corpus-audit.yml"
 
 jobs:
   corpus-audit:

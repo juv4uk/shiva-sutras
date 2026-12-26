@@ -8,6 +8,14 @@ on:
       - "prototype/sutra_graph/remaining_relation_evidence.json"
       - "prototype/sutra_graph/check_relation_evidence_coverage.py"
       - ".github/workflows/panini-relation-evidence-coverage.yml"
+  push:
+    branches: [master]
+    paths:
+      - "prototype/sutra_graph/curated_controls_edges.tsv"
+      - "prototype/sutra_graph/adhikara_6184_relation_evidence.json"
+      - "prototype/sutra_graph/remaining_relation_evidence.json"
+      - "prototype/sutra_graph/check_relation_evidence_coverage.py"
+      - ".github/workflows/panini-relation-evidence-coverage.yml"
   workflow_dispatch:
 
 jobs:

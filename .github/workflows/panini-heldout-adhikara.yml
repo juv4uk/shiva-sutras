@@ -8,6 +8,14 @@ on:
       - "prototype/sutra_graph/adhikara_6184_relation_evidence.json"
       - "prototype/sutra_graph/heldout_adhikara.py"
       - ".github/workflows/panini-heldout-adhikara.yml"
+  push:
+    branches: [master]
+    paths:
+      - "prototype/sutra_graph/curated_controls_edges.tsv"
+      - "prototype/sutra_graph/primary_text_anchors.json"
+      - "prototype/sutra_graph/adhikara_6184_relation_evidence.json"
+      - "prototype/sutra_graph/heldout_adhikara.py"
+      - ".github/workflows/panini-heldout-adhikara.yml"
   workflow_dispatch:
 
 permissions:

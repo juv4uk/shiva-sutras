@@ -7,6 +7,13 @@ on:
       - "prototype/sutra_graph/primary_text_anchors.json"
       - "prototype/sutra_graph/check_primary_text_anchors.py"
       - ".github/workflows/panini-primary-text-anchor.yml"
+  push:
+    branches: [master]
+    paths:
+      - "prototype/sutra_graph/curated_controls_edges.tsv"
+      - "prototype/sutra_graph/primary_text_anchors.json"
+      - "prototype/sutra_graph/check_primary_text_anchors.py"
+      - ".github/workflows/panini-primary-text-anchor.yml"
   workflow_dispatch:
 
 jobs:
